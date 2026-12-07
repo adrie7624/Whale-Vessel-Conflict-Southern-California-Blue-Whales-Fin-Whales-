@@ -9,12 +9,11 @@ The analysis combines wildlife movement data with NOAA vessel routing measures t
 Where are areas of highest potential conflict between Blue and Fin Whale movements and designated commercial vessel routing corridors along the Southern California coast?
 
 # Data
-Blue Whale telemetry locations (MOVEBANK)
-Fin Whale telemetry locations (MOVEBANK)
+   - Blue Whale & Fin Whale telemetry locations (MOVEBANK)
 
 Irvine LM, Follett TM, Winsor MH, Mate BR, Palacios DM. 2020. Data from: Study "Blue and fin whales Southern California 2014-2015 - Argos data". Movebank Data Repository. https://doi.org/10.5441/001/1.98f5r6d0
 
-Southern California Vessel Routes (NOAA Marine Cadastre)
+   - Southern California Vessel Routes (NOAA Marine Cadastre)
 
 https://hub.marinecadastre.gov/pages/vesseltraffic
 
